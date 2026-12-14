@@ -1,0 +1,18 @@
+# Arduino / build output
+build/
+*.hex
+*.elf
+*.bin
+
+# Proteus backups and temporary files
+*.pdsbak
+*.DBK
+*.SDF
+*.workspace
+Backup Of *
+Last Loaded *
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
